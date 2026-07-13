@@ -1,0 +1,15 @@
+# Environments
+.env
+
+# Data and Models
+data/datasets/
+*.pkl
+*.pt
+*.pth
+*.joblib
+*.model
+mlruns/
+__pycache__/
+*.pyc
+venv/
+*.exe
